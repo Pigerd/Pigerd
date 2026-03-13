@@ -1,5 +1,6 @@
 ## Hi there 👋
-
+I'm kylon, currently a postgraduate student in Dalian Maritime University.
+I'm learning things about AI Agent and trying utilize them in Wireless Communication.
 <!--
 **Pigerd/Pigerd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
